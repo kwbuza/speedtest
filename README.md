@@ -6,6 +6,41 @@ A zero-dependency CLI tool that measures your internet latency, download speed, 
 
 - Python 3.6+
 
+## Install as a global command
+
+### macOS / Linux
+
+```bash
+# 1. Clone the repo (or download speedtest.py directly)
+git clone https://github.com/kwbuza/speedtest.git
+cd speedtest
+
+# 2. Make the script executable
+chmod +x speedtest.py
+
+# 3. Copy it to a directory on your PATH
+sudo cp speedtest.py /usr/local/bin/speedtest
+```
+
+You can now run it from anywhere:
+
+```bash
+speedtest
+speedtest --no-upload
+speedtest --json
+```
+
+To uninstall, simply remove the file:
+
+```bash
+sudo rm /usr/local/bin/speedtest
+```
+
+> **Note:** If `/usr/local/bin` is not on your `PATH`, add the following to your `~/.zshrc` (macOS) or `~/.bashrc` (Linux) and restart your shell:
+> ```bash
+> export PATH="/usr/local/bin:$PATH"
+> ```
+
 ## Usage
 
 ```
